@@ -6,6 +6,10 @@ follow [Semantic Versioning](https://semver.org/).
 
 ## [Unreleased]
 
+### Changed
+
+- **Editors.** The ruler in Neovim and VSCodium moved from column 100 to 80.
+
 ## [1.0.0]
 
 The first release: a Debian 13 desktop on X11 and i3, installed by one script.
